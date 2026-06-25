@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/LibraryManagementSystem_new/src/java/com/library/dao/AdminDAO.java</file>
+            <file>file:/C:/LibraryManagementSystem_new/src/java/com/library/dao/BookDAO.java</file>
+            <file>file:/C:/LibraryManagementSystem_new/src/java/com/library/dao/BookLoanDAO.java</file>
+            <file>file:/C:/LibraryManagementSystem_new/src/java/com/library/dao/BorrowerDAO.java</file>
+            <file>file:/C:/LibraryManagementSystem_new/src/java/com/library/dao/PenaltyDAO.java</file>
+            <file>file:/C:/LibraryManagementSystem_new/src/java/com/library/dao/DBConnection.java</file>
+            <file>file:/C:/LibraryManagementSystem_new/src/java/com/library/model/Admin.java</file>
+            <file>file:/C:/LibraryManagementSystem_new/src/java/com/library/model/Book.java</file>
+            <file>file:/C:/LibraryManagementSystem_new/src/java/com/library/model/BookLoan.java</file>
+            <file>file:/C:/LibraryManagementSystem_new/src/java/com/library/model/Borrower.java</file>
+            <file>file:/C:/LibraryManagementSystem_new/src/java/com/library/model/Penalty.java</file>
+            <file>file:/C:/LibraryManagementSystem_new/src/java/com/library/servlet/BookLoanServlet.java</file>
+            <file>file:/C:/LibraryManagementSystem_new/src/java/com/library/servlet/BookServlet.java</file>
+            <file>file:/C:/LibraryManagementSystem_new/src/java/com/library/servlet/BorrowerServlet.java</file>
+            <file>file:/C:/LibraryManagementSystem_new/src/java/com/library/servlet/LoginServlet.java</file>
+            <file>file:/C:/LibraryManagementSystem_new/src/java/com/library/servlet/PenaltyServlet.java</file>
+            <file>file:/C:/LibraryManagementSystem_new/src/java/com/library/servlet/SessionFilter.java</file>
+        </group>
+    </open-files>
+</project-private>
